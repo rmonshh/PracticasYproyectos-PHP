@@ -1,0 +1,22 @@
+{
+    "generat": "2026-10-31",
+    "proveidors": {
+        "Components BCN": {
+            "articles": 8,
+            "base": 399.6,
+            "total": 483.52
+        },
+        "InfoCat": {
+            "articles": 40,
+            "base": 408,
+            "total": 493.68
+        },
+        "XarxaPro": {
+            "articles": 51,
+            "base": 296.5,
+            "total": 358.77
+        }
+    },
+    "total": 1335.96,
+    "errors": 2
+}
